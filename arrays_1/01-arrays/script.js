@@ -32,10 +32,9 @@ console.log(teachers);
 teachers.unshift("Sarah");
 console.log(teachers);
 // 7. Trova l'indice dell'insegnante 'Lewis' nell'array teachers
-const i = teachers.indexOf("Lewis");
-console.log(i);
+const lewisIndex = teachers.indexOf("Lewis");
+console.log(lewisIndex);
 // e salvalo nella variabile lewisIndex
-const lewisIndex = null;
 
 // 8. Verifica se l'array teachers è vuoto
 // e salva il risultato nella variabile isTeachersEmpty
