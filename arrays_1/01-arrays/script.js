@@ -32,6 +32,8 @@ console.log(teachers);
 teachers.unshift("Sarah");
 console.log(teachers);
 // 7. Trova l'indice dell'insegnante 'Lewis' nell'array teachers
+const i = teachers.indexOf("Lewis");
+console.log(i);
 // e salvalo nella variabile lewisIndex
 const lewisIndex = null;
 
